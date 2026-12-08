@@ -13,7 +13,7 @@ repos:
           regexTarget = \"line\"
           regexes = [\"triage[.]keys-table\"]" gitleaks git --redact --verbose'
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.6
     hooks:
       - id: ruff-check     # rules: ruff.toml
   - repo: local
